@@ -116,5 +116,6 @@ If you are using this repository for your paper, please cite our work
 - SQuAD: [https://rajpurkar.github.io/SQuAD-explorer/](https://rajpurkar.github.io/SQuAD-explorer/)
 - ImageNet: [https://www.image-net.org/](https://www.image-net.org/)
 
-
+# License
+See [LICENSE](https://github.com/zqming-cs/ADTopk/blob/main/LICENSE).
 
